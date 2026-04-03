@@ -1,0 +1,500 @@
+   15      
+   16      return false;
+   17  }
+   18  size_t ht_size(HashTable *ht) {
+   19          return 0;
+   20      }
+   21      
+   22      HashTableImpl *impl = (HashTableImpl *)ht;
+   23      return impl->size;
+   24  git pull
+   25  make clean
+   26  make all
+   27  make test_hashtable
+   28  git pull
+   29  make clean
+   30  make all
+   31  make test_hashtable
+   32  git pull
+   33  make clean
+   34  make all
+   35  git pull
+   36  make clean
+   37  make all
+   38  make test_hashtable
+   39  make clean
+   40  make all
+   41  make test_week4
+   42  git pull
+   43  git pull
+   44  make clean
+   45  make all
+   46  git pull
+   47  make clean
+   48  make all
+   49  make test_week4
+   50  git pull
+   51  make clean
+   52  make all
+   53  make test_week4
+   54  git pull
+   55  make clean
+   56  make all
+   57  make test_week4
+   58  git pull
+   59  make clean
+   60  make all
+   61  make test_week4
+   62  git pull
+   63  git pull
+   64  make clean
+   65  make all
+   66  make test_week4
+   67  git pull
+   68  make clean
+   69  make all
+   70  make test_week4
+   71  git pull
+   72  make clean
+   73  make all
+   74  make test_week4
+   75  git pull
+   76  make clean
+   77  make all
+   78  make test_week4
+   79  logout
+   80  git clone mm-lab-Anand0118
+   81  git clone https://github.com/cs429-sp2026/mm-lab-Anand0118
+   82  git clone https://github.com/cs429-sp2026/mm-lab-Anand0118
+   83  cd mm-lab-Anand0118
+   84  cd mm-lab-Anand0118
+   85  git pull
+   86  make clean
+   87  make all
+   88  make
+   89  git pull
+   90  git pull
+   91  make
+   92  git pull
+   93  make
+   94  cd mm-lab-Anand0118
+   95  git pull
+   96  make
+   97  git pull
+   98  make
+   99  git pull
+  100  make
+  101  make
+  102  make clean
+  103  make
+  104  make heap_runner
+  105  ./heap_runner
+  106  git pull
+  107  make heap_runner
+  108  ./heap_runner
+  109  make
+  110  ./runner -f traces/short1.rep
+  111  python3 driver.py -w1
+  112  git pull
+  113  make heap_runner
+  114  ./heap_runner
+  115  make
+  116  ./heap_runner
+  117  ./runner -f traces/short1.rep
+  118  ./runner -r traces/short1.rep
+  119  python3 driver.py -w1
+  120  git pull
+  121  make
+  122  python3 driver.py -w1
+  123  make
+  124  ./runner traces/week1/short1.rep
+  125  ./runner -r traces/week1/short1.rep
+  126  ./runner -r traces/week1/short2.rep
+  127  ./runner -r traces/week1/short1-bal.rep
+  128  make
+  129  make clean
+  130  make all
+  131  make
+  132  python3 driver.py -w1
+  133  make
+  134  make clean
+  135  make
+  136  make
+  137  make all
+  138  make
+  139  python3 driver.py -w1
+  140  ./runner -r traces/week1/short1-bal.rep
+  141  cd mm-lab-Anand0118
+  142  make
+  143  python3 driver.py -w1
+  144  make
+  145  make clean
+  146  make
+  147  python3 driver.py -w1
+  148  git pull
+  149  make
+  150  git pull
+  151  make
+  152  python3 driver.py -w1
+  153  make
+  154  python3 driver.py -w1
+  155  make clean
+  156  make all
+  157  python3 driver.py -w1
+  158  make
+  159  python3 driver.py -w1
+  160  make
+  161  python3 driver.py -w1
+  162  cd mm-lab-Anand0118
+  163  git pull
+  164  cd mm-lab-Anand0118
+  165  git pull
+  166  git pull
+  167  make
+  168  ./bump_test
+  169  python3 driver.py
+  170  git pull
+  171  ./bump_test
+  172  python3 driver.py
+  173  git pull
+  174  make
+  175  python3 driver.py
+  176  git pull
+  177  make
+  178  python3 driver.py
+  179  git pull
+  180  make
+  181  ./runner -c traces/week1/short1.rep
+  182  ./runner -c -v traces/week1/short1.rep   # verbose output
+  183  ./bump_test
+  184  python3 driver.py
+  185  git pull
+  186  make
+  187  git pull
+  188  make
+  189  git pull
+  190  make
+  191  python3 driver.py
+  192  git pull
+  193  make
+  194  python3 driver.py
+  195  git pull
+  196  make
+  197  git pull
+  198  make
+  199  python3 driver.py
+  200  git pull
+  201  make
+  202  python3 driver.py
+  203  git pull
+  204  make
+  205  python3 driver.py
+  206  git pull
+  207  make
+  208  python3 driver.py
+  209  git pull
+  210  make
+  211  python3 driver.py
+  212  git pull
+  213  make
+  214  python3 driver.py
+  215  git pull
+  216  make
+  217  python3 driver.py
+  218  git pull
+  219  cd mm-lab-Anand0118
+  220  git pull
+  221  make clean
+  222  make
+  223  python3 driver.py
+  224  git pull
+  225  make clean
+  226  make
+  227  python3 driver.py
+  228  git pull
+  229  make clean
+  230  make
+  231  python3 driver.py
+  232  ./heap_runner
+  233  git pull
+  234  make clean
+  235  make
+  236  python3 driver.py
+  237  git pull
+  238  git pull
+  239  make clean
+  240  make
+  241  python3 driver.py
+  242  python3 driver.py
+  243  python3 driver.py
+  244  git pull
+  245  make clean
+  246  make
+  247  python3 driver.py
+  248  git pull
+  249  git pull
+  250  make clean
+  251  make
+  252  python3 driver.py
+  253  git pull
+  254  make clean
+  255  make
+  256  python3 driver.py
+  257  python3 driver.py
+  258  make clean
+  259  make
+  260  python3 driver.py
+  261  python3 driver.py
+  262  python3 driver.py
+  263  python3 driver.py
+  264  python3 driver.py
+  265  python3 driver.py
+  266  git pull
+  267  make clean
+  268  make
+  269  python3 driver.py
+  270  python3 driver.py
+  271  git pull
+  272  make clean
+  273  make
+  274  git pull
+  275  make clean
+  276  make
+  277  python3 driver.py
+  278  git clone
+  279  git remote -v
+  280  trike
+  281  make trike
+  282  make clean
+  283  make all
+  284  make trike
+  285  git clone
+  286  git clone https://github.com/cs429-sp2026/se-lab-anand-julapalli-and-abhi-malempati
+  287  git pull
+  288  cd se-lab-anand-julapalli-and-abhi-malempati
+  289  git pull
+  290  make week1
+  291  bin/test-hw
+  292  make EXEC
+  293  $(BIN_DIR)/sb
+  294  make $(BIN_DIR)/sb
+  295  (BIN_DIR)/sb
+  296  make (BIN_DIR)/sb
+  297  $(BIN_DIR)/sb
+  298  EXEC
+  299  	mkdir -p $(BIN_DIR)
+  300  mkdir -p $(BIN_DIR)
+  301  make subway
+  302  bin/sb
+  303  bin/sb -i testcases/catdel.trace
+  304  make cheba
+  305  gdb bin/sb
+  306  make subway
+  307  make potbelly
+  308  gdb
+  309  make potbelly
+  310  gdb bin/sb
+  311  make snarfs
+  312  make potbelly
+  313  gdb run -i testcases/catdel.trace
+  314  gdb bin/sb
+  315  make snarfs
+  316  make potbelly
+  317  make clean
+  318  make snarfs
+  319  make potbelly
+  320  gdb bin/sb
+  321  make snargs
+  322  make snarfs
+  323  make potbelly
+  324  gdb bin/sb
+  325  make snarfs
+  326  make potbelly
+  327  make cheba
+  328  chmod +x ref_sb
+  329  make cheba
+  330  git clone git@github.com:Anand0118/CLTP-Practice.git
+  331  git clone git@github.com:Anand0118/CLTP-Practice.git
+  332  ssh-keygen -t ed25519 -C "your_email@example.com"
+  333  Get-Content C:\Users\YourUsername\.ssh\id_ed25519.pub | Set-Clipboard
+  334  Get-Content $HOME\.ssh\id_ed25519.pub
+  335  type $HOME\.ssh\id_ed25519.pub
+  336  cat /u/anandj18/.ssh/id_ed25519.pub
+  337  git clone git@github.com:Anand0118/CLTP-Practice.git
+  338  make cobra
+  339  make stitch
+  340  bin/second_trie
+  341  ls -a
+  342  cd Makefile
+  343  cd mastery-version-alpha-master
+  344  make cobra
+  345  make lilo
+  346  gdb bin/second_trie
+  347  ./bin/second_trie
+  348  bin/second_trie
+  349  gdb nin/second_trie
+  350  gdb bin/second_trie
+  351  make nany
+  352  make cobra
+  353  make stitch
+  354  make nani
+  355  chmod +x ./trie_ref
+  356  make nani
+  357  make cobra
+  358  make stitch
+  359  make nani
+  360  gdb bin/second_trie
+  361  gdb bin/second_trie
+  362  make cobra
+  363  make lilo
+  364  gdb bin/second_trie
+  365  make cobra
+  366  make lilo
+  367  make cobra
+  368  make lilo
+  369  make nani
+  370  history
+  371  history > shell_logs.txt
+  372  cd ..
+  373  rm -f master-version-alpha-master
+  374  git config --global user.name "Your Name"
+  375  git config --global user.name Anand Julapali
+  376  git config --global user.email anand118@live.com
+  377  git config --global user.name "Your Name"
+  378  git config --global user.name Anand Julapalli
+  379  rm -rf master-version-alpha-master
+  380  rm -rf mastery-version-alpha-master/
+  381  git clone git@github.com:Anand0118/CLTP-Practice-2.git
+  382  git clone git@github.com:Anand0118/CLTP-Practice-3.git
+  383  ./bin/second_true
+  384  ./bin/second_trie
+  385  bin/second_trie
+  386  make nalo
+  387  bin/second_trie
+  388  ./bin/second_trie
+  389  /bin/second_trie
+  390  make maui
+  391  make nalo
+  392  make maui
+  393  bin/second_trie
+  394  gdb bin/second_trie
+  395  make nalo
+  396  make maui
+  397  make nalo
+  398  make maui
+  399  make tamatoa
+  400  chmod +x ./trie_ref
+  401  make tamatoa
+  402  make nalo
+  403  make maui
+  404  make tamatoa
+  405  make nalo
+  406  make maui
+  407  make tamatoa
+  408  gdb bin/second_true
+  409  gdb bin/second_trie
+  410  make nalo
+  411  make maui
+  412  gdb bin/second_trie
+  413  make nalo
+  414  make maui
+  415  gdb bin/second_trie
+  416  make tamatoa
+  417  git clone git@github.com:Anand0118/CLTP-Practice-4.git
+  418  cd mastery-version-a-master
+  419  touch ~/.gdbinit
+  420  set history save on ~/.gdbinit
+  421  make clean
+  422  make debug
+  423  make check
+  424  touch ~/.gdbinit
+  425  echo set history save on
+  426  echo "set history save on" < ~/.gdbinit
+  427  echo "set history save on" > ~/.gdinit
+  428  make clean
+  429  make debug
+  430  make check
+  431  chmod +x ./mini_ci_reference
+  432  make check
+  433  gdb mini_ci
+  434  mini_ci
+  435  ./mini_ci
+  436  gdb mini_ci
+  437  make clean
+  438  make debug
+  439  make check
+  440  gdb mini_ci
+  441  make clean
+  442  make debug
+  443  make check
+  444  gdb mini_ci
+  445  make clean
+  446  make debug
+  447  make check
+  448  gdb mini_ci
+  449  make clean
+  450  make debug
+  451  make check
+  452  make cleanq
+  453  make clean
+  454  make debug
+  455  gdb mini_ci
+  456  make clean
+  457  make debug
+  458  make check
+  459  history
+  460  history > shell_logs.txt
+  461  cd ..
+  462  rm -rf mastery-version-a-master
+  463  logoff
+  464  logout
+  465  exit
+  466  git clone git@github.com:Anand0118/CLTP-Practice-5.git
+  467  bin/orderlogs
+  468  make spinosaurus
+  469  make trike
+  470  make stego
+  471  touch .aicheck
+  472  make stego
+  473  make spinosaurus
+  474  make trike
+  475  chmod +x testcases/uneven_old
+  476  make stego
+  477  chmod +x ./ref_order
+  478  make stego
+  479  gdb bin/orderlogs
+  480  bin/orderlogs
+  481  gdb bin/orderlogs
+  482  make spinosaurus
+  483  make trike
+  484  make stego
+  485  gdb bin/orderlogs
+  486  make spinosaurus
+  487  make trike
+  488  make stego
+  489  gdb bin/orderlogs
+  490  make spinosaurus
+  491  make trike
+  492  make stego
+  493  gdb bin/orderlogs
+  494  make spinosaurus
+  495  make trike
+  496  make stego
+  497  history > shell_logs.txt
+  498  cd ..
+  499  rm -rf f2025e1-b-master
+  500  git clone git@github.com:Anand0118/CLTP-Practice-6.git
+  501  make snarfs
+  502  make potbelly
+  503  make chba
+  504  make cheba
+  505  chmod +x ./ref_sb
+  506  make sheba
+  507  make cheba
+  508  bin/orderlogs
+  509  bin/sb
+  510  gdb bin/sb
+  511  make snarfs
+  512  make potbelly
+  513  make cheba
+  514  history > shell_logs.txt
